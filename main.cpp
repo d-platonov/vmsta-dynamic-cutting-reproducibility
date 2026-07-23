@@ -32,7 +32,7 @@ struct RunConfiguration {
 // Synthetic smoke test:
 //     {ExperimentRegime::synthetic_window, 10}
 // Synthetic paper run:
-//     {ExperimentRegime::synthetic_window, 1'000}
+//     {ExperimentRegime::synthetic_window, 10'000}
 constexpr RunConfiguration k_run_configuration{
     ExperimentRegime::ordinary,
     10,

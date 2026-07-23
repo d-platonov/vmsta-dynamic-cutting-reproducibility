@@ -1,0 +1,6 @@
+simulation
+simulation.exe
+*.o
+*.obj
+.idea/
+cmake-build-*/
